@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Evaluate Tool",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "multiagent_evaluation.agents.orchestrator.evaluation_orchestrator",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": false
+        }
+    ]
+}
